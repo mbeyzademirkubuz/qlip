@@ -1,0 +1,27 @@
+QLIP KURULUMU
+=============
+
+1) Qlip simgesini yandaki "Applications" klasörüne sürükle.
+
+2) Applications klasöründen Qlip'i aç.
+   Qlip imzasız (Apple Developer hesabı olmadan) dağıtıldığı için macOS ilk açılışta
+   "Qlip açılamadı / doğrulanamadı" diyebilir. Bu durumda:
+     - Sistem Ayarları > Gizlilik ve Güvenlik'e git,
+     - aşağıda "Qlip engellendi" yazısının yanındaki "Yine de Aç" düğmesine bas,
+     - Mac parolanı girip "Aç" de.
+   Ya da Terminal'de tek komut:
+     xattr -dr com.apple.quarantine /Applications/Qlip.app
+
+3) Qlip menü çubuğunda (sağ üstte) pano simgesiyle çalışır, Dock'ta görünmez.
+   ⌘⇧V ile aç. Kısayolu Ayarlar'dan değiştirebilirsin.
+
+4) Seçtiğin öğenin doğrudan yapıştırılması için:
+   Sistem Ayarları > Gizlilik ve Güvenlik > Erişilebilirlik > Qlip'i aç.
+   (İzin vermezsen Qlip öğeyi kopyalar, ⌘V ile sen yapıştırırsın.)
+
+5) Ekran görüntüsünü Qlip'e düşürmek için:
+   ⌘⇧5 > Seçenekler > "Panoya kopyala" seç, ya da ⌘⌃⇧4 ile alan seç.
+
+Güncelleme: Yeni sürümü aynı şekilde Applications'a sürükleyip "Değiştir" de.
+Not: Her yeni sürümden sonra macOS Erişilebilirlik iznini yeniden isteyebilir
+(listeden Qlip'i kaldırıp tekrar ekle).
